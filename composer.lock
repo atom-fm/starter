@@ -4,20 +4,56 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "68ea1d957e05f64bd4469c38e985bee8",
+    "content-hash": "90e0a16d8555e7f542febd787e9aa55f",
     "packages": [
         {
-            "name": "atom-fm/console",
+            "name": "atom-fm/client",
             "version": "v0.1.0",
             "source": {
                 "type": "git",
-                "url": "https://github.com/atom-fm/console.git",
-                "reference": "132243661692088c049f99b578c8b3b6ada4d12d"
+                "url": "https://github.com/atom-fm/client.git",
+                "reference": "0e220a340423a2e64721c8d91e704bc361e8db09"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/atom-fm/console/zipball/132243661692088c049f99b578c8b3b6ada4d12d",
-                "reference": "132243661692088c049f99b578c8b3b6ada4d12d",
+                "url": "https://api.github.com/repos/atom-fm/client/zipball/0e220a340423a2e64721c8d91e704bc361e8db09",
+                "reference": "0e220a340423a2e64721c8d91e704bc361e8db09",
+                "shasum": ""
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "0.1.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Atom\\Client\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "Standalone Atom browser runtime for server-rendered HTML",
+            "support": {
+                "issues": "https://github.com/atom-fm/client/issues",
+                "source": "https://github.com/atom-fm/client/tree/v0.1.0"
+            },
+            "time": "2026-11-28T20:28:58+00:00"
+        },
+        {
+            "name": "atom-fm/console",
+            "version": "v1.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/atom-fm/console.git",
+                "reference": "5b90c07e938f6a2c1d87f5690433b5faabeaaff4"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/atom-fm/console/zipball/5b90c07e938f6a2c1d87f5690433b5faabeaaff4",
+                "reference": "5b90c07e938f6a2c1d87f5690433b5faabeaaff4",
                 "shasum": ""
             },
             "require": {
@@ -45,28 +81,27 @@
             "description": "Command registration, discovery, and execution for PHP CLIs",
             "support": {
                 "issues": "https://github.com/atom-fm/console/issues",
-                "source": "https://github.com/atom-fm/console/tree/v0.1.0"
+                "source": "https://github.com/atom-fm/console/tree/v1.0.0"
             },
-            "time": "2026-11-26T17:29:27+00:00",
-            "published-time": "2026-11-26T19:23:56+00:00"
+            "time": "2026-11-26T19:32:29+00:00"
         },
         {
             "name": "atom-fm/database",
-            "version": "v1.0.0",
+            "version": "v1.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/atom-fm/database.git",
-                "reference": "cd9d6e665c97034d46296884d6bf702da6f0c7ba"
+                "reference": "ff4854a4e109f751146be6593d91eaa0f6dfb9f7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/atom-fm/database/zipball/cd9d6e665c97034d46296884d6bf702da6f0c7ba",
-                "reference": "cd9d6e665c97034d46296884d6bf702da6f0c7ba",
+                "url": "https://api.github.com/repos/atom-fm/database/zipball/ff4854a4e109f751146be6593d91eaa0f6dfb9f7",
+                "reference": "ff4854a4e109f751146be6593d91eaa0f6dfb9f7",
                 "shasum": ""
             },
             "require": {
-                "atom-fm/orm": "^0.1",
-                "atom-fm/sql": "^0.1",
+                "atom-fm/orm": "^1.0",
+                "atom-fm/sql": "^1.0",
                 "ext-pdo": "*",
                 "php": "^8.4"
             },
@@ -92,23 +127,22 @@
             "description": "PDO drivers, schema tools, and migrations for PHP",
             "support": {
                 "issues": "https://github.com/atom-fm/database/issues",
-                "source": "https://github.com/atom-fm/database/tree/v1.0.0"
+                "source": "https://github.com/atom-fm/database/tree/v1.1.0"
             },
-            "time": "2026-12-05T12:30:22+00:00",
-            "published-time": "2026-12-05T12:35:45+00:00"
+            "time": "2026-12-05T14:47:22+00:00"
         },
         {
             "name": "atom-fm/di",
-            "version": "v0.1.0",
+            "version": "v1.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/atom-fm/di.git",
-                "reference": "de08ceebc717ea605251a4c3fed3bf2ec955d797"
+                "reference": "565e3e4be2b0fb737c952bbf9c02b782013e29f0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/atom-fm/di/zipball/de08ceebc717ea605251a4c3fed3bf2ec955d797",
-                "reference": "de08ceebc717ea605251a4c3fed3bf2ec955d797",
+                "url": "https://api.github.com/repos/atom-fm/di/zipball/565e3e4be2b0fb737c952bbf9c02b782013e29f0",
+                "reference": "565e3e4be2b0fb737c952bbf9c02b782013e29f0",
                 "shasum": ""
             },
             "require": {
@@ -136,39 +170,43 @@
             "description": "Constructor injection and scoped service providers for PHP",
             "support": {
                 "issues": "https://github.com/atom-fm/di/issues",
-                "source": "https://github.com/atom-fm/di/tree/v0.1.0"
+                "source": "https://github.com/atom-fm/di/tree/v1.0.0"
             },
-            "time": "2026-11-26T17:29:26+00:00",
-            "published-time": "2026-11-26T19:24:22+00:00"
+            "time": "2026-12-05T11:47:08+00:00"
         },
         {
             "name": "atom-fm/framework",
-            "version": "v0.2.1",
+            "version": "v0.4.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/atom-fm/framework.git",
-                "reference": "4f44cd7a396f46407ae4890ff9deea2dfabe78be"
+                "reference": "29f50a4d7b058f9f009c7efbecce165a4e345993"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/atom-fm/framework/zipball/4f44cd7a396f46407ae4890ff9deea2dfabe78be",
-                "reference": "4f44cd7a396f46407ae4890ff9deea2dfabe78be",
+                "url": "https://api.github.com/repos/atom-fm/framework/zipball/29f50a4d7b058f9f009c7efbecce165a4e345993",
+                "reference": "29f50a4d7b058f9f009c7efbecce165a4e345993",
                 "shasum": ""
             },
             "require": {
-                "atom-fm/console": "^0.1",
-                "atom-fm/di": "^0.1",
-                "atom-fm/mail": "^0.1",
-                "atom-fm/profiler": "^0.1",
-                "atom-fm/validation": "^0.1",
-                "atom-fm/view": "^0.1",
+                "atom-fm/client": "^0.1",
+                "atom-fm/console": "^1.0",
+                "atom-fm/di": "^1.0",
+                "atom-fm/mail": "^1.0",
+                "atom-fm/profiler": "^1.0",
+                "atom-fm/validation": "^1.0",
+                "atom-fm/view": "^1.0",
                 "dragonmantank/cron-expression": "^3.6",
                 "php": "^8.4"
             },
+            "conflict": {
+                "symfony/mailer": ">=8.0.0 <8.1.12",
+                "symfony/mime": ">=7.4.0 <7.4.22 || >=8.0.0 <8.1.10"
+            },
             "require-dev": {
-                "atom-fm/database": "^0.1",
-                "atom-fm/orm": "^0.1",
-                "atom-fm/sql": "^0.1",
+                "atom-fm/database": "^1.0",
+                "atom-fm/orm": "^1.0",
+                "atom-fm/sql": "^1.0",
                 "phpbench/phpbench": "~1.4.0",
                 "phpstan/phpstan": "^2.2",
                 "phpunit/phpunit": "^11.0"
@@ -179,7 +217,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "0.2.x-dev"
+                    "dev-master": "0.3.x-dev"
                 }
             },
             "autoload": {
@@ -197,28 +235,28 @@
                 "framework"
             ],
             "support": {
-                "source": "https://github.com/atom-fm/framework/tree/v0.2.1"
+                "source": "https://github.com/atom-fm/framework/tree/v0.4.0"
             },
-            "time": "2026-11-26T17:29:29+00:00",
-            "published-time": "2026-11-26T19:25:49+00:00"
+            "time": "2026-12-05T14:47:24+00:00"
         },
         {
             "name": "atom-fm/mail",
-            "version": "v0.1.0",
+            "version": "v1.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/atom-fm/mail.git",
-                "reference": "ab7604b303c5350df0c3f3f62ea1e5a22a8499b4"
+                "reference": "c26c042254cf4b4a7e1f4c353b2f5e92b5210c5d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/atom-fm/mail/zipball/ab7604b303c5350df0c3f3f62ea1e5a22a8499b4",
-                "reference": "ab7604b303c5350df0c3f3f62ea1e5a22a8499b4",
+                "url": "https://api.github.com/repos/atom-fm/mail/zipball/c26c042254cf4b4a7e1f4c353b2f5e92b5210c5d",
+                "reference": "c26c042254cf4b4a7e1f4c353b2f5e92b5210c5d",
                 "shasum": ""
             },
             "require": {
                 "php": "^8.4",
-                "symfony/mailer": "^8.0.12"
+                "symfony/mailer": "^8.1.12",
+                "symfony/mime": "^7.4.22 || ^8.1.10"
             },
             "require-dev": {
                 "phpstan/phpstan": "^2.2",
@@ -242,27 +280,26 @@
             "description": "Mail messages, templates, and Symfony Mailer integration for PHP",
             "support": {
                 "issues": "https://github.com/atom-fm/mail/issues",
-                "source": "https://github.com/atom-fm/mail/tree/v0.1.0"
+                "source": "https://github.com/atom-fm/mail/tree/v1.0.0"
             },
-            "time": "2026-11-26T17:29:26+00:00",
-            "published-time": "2026-11-26T19:23:48+00:00"
+            "time": "2026-12-05T12:26:17+00:00"
         },
         {
             "name": "atom-fm/orm",
-            "version": "v0.1.3",
+            "version": "v1.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/atom-fm/orm.git",
-                "reference": "46c2f18949feec442b15e643d909cffa1bfdc70b"
+                "reference": "94d27f5193c5f30dff5bb36b93eeff24efa31fa1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/atom-fm/orm/zipball/46c2f18949feec442b15e643d909cffa1bfdc70b",
-                "reference": "46c2f18949feec442b15e643d909cffa1bfdc70b",
+                "url": "https://api.github.com/repos/atom-fm/orm/zipball/94d27f5193c5f30dff5bb36b93eeff24efa31fa1",
+                "reference": "94d27f5193c5f30dff5bb36b93eeff24efa31fa1",
                 "shasum": ""
             },
             "require": {
-                "atom-fm/sql": "^0.1",
+                "atom-fm/sql": "^1.0",
                 "ext-pdo": "*",
                 "php": "^8.4"
             },
@@ -288,23 +325,22 @@
             "description": "Attribute-based PHP models and persistence using PDO",
             "support": {
                 "issues": "https://github.com/atom-fm/orm/issues",
-                "source": "https://github.com/atom-fm/orm/tree/v0.1.3"
+                "source": "https://github.com/atom-fm/orm/tree/v1.1.0"
             },
-            "time": "2026-12-02T14:57:36+00:00",
-            "published-time": "2026-12-02T14:58:18+00:00"
+            "time": "2026-12-05T14:47:16+00:00"
         },
         {
             "name": "atom-fm/profiler",
-            "version": "v0.1.0",
+            "version": "v1.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/atom-fm/profiler.git",
-                "reference": "120bb321e4f8d450ec04dfae2f3849b8e83a3970"
+                "reference": "e860d9ea9bc8eca10bb019b491619f2f9f1e26a5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/atom-fm/profiler/zipball/120bb321e4f8d450ec04dfae2f3849b8e83a3970",
-                "reference": "120bb321e4f8d450ec04dfae2f3849b8e83a3970",
+                "url": "https://api.github.com/repos/atom-fm/profiler/zipball/e860d9ea9bc8eca10bb019b491619f2f9f1e26a5",
+                "reference": "e860d9ea9bc8eca10bb019b491619f2f9f1e26a5",
                 "shasum": ""
             },
             "require": {
@@ -332,14 +368,13 @@
             "description": "In-process timing spans and summaries for PHP",
             "support": {
                 "issues": "https://github.com/atom-fm/profiler/issues",
-                "source": "https://github.com/atom-fm/profiler/tree/v0.1.0"
+                "source": "https://github.com/atom-fm/profiler/tree/v1.0.0"
             },
-            "time": "2026-11-26T17:29:26+00:00",
-            "published-time": "2026-11-26T19:24:25+00:00"
+            "time": "2026-11-26T19:32:25+00:00"
         },
         {
             "name": "atom-fm/sql",
-            "version": "v0.1.2",
+            "version": "v1.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/atom-fm/sql.git",
@@ -376,23 +411,22 @@
             "description": "Parameterized SQL query builder and dialect compilers for PHP",
             "support": {
                 "issues": "https://github.com/atom-fm/sql/issues",
-                "source": "https://github.com/atom-fm/sql/tree/v0.1.2"
+                "source": "https://github.com/atom-fm/sql/tree/v1.0.0"
             },
-            "time": "2026-11-26T17:29:27+00:00",
-            "published-time": "2026-11-26T17:30:40+00:00"
+            "time": "2026-11-26T17:29:27+00:00"
         },
         {
             "name": "atom-fm/validation",
-            "version": "v0.1.0",
+            "version": "v1.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/atom-fm/validation.git",
-                "reference": "838444424260616de6f48ea825c5119b789582a6"
+                "reference": "ded351f9db9475a46a5596ac5c584e9a413a8eb3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/atom-fm/validation/zipball/838444424260616de6f48ea825c5119b789582a6",
-                "reference": "838444424260616de6f48ea825c5119b789582a6",
+                "url": "https://api.github.com/repos/atom-fm/validation/zipball/ded351f9db9475a46a5596ac5c584e9a413a8eb3",
+                "reference": "ded351f9db9475a46a5596ac5c584e9a413a8eb3",
                 "shasum": ""
             },
             "require": {
@@ -420,23 +454,22 @@
             "description": "Attribute and schema validation for PHP",
             "support": {
                 "issues": "https://github.com/atom-fm/validation/issues",
-                "source": "https://github.com/atom-fm/validation/tree/v0.1.0"
+                "source": "https://github.com/atom-fm/validation/tree/v1.0.0"
             },
-            "time": "2026-11-26T17:29:26+00:00",
-            "published-time": "2026-11-26T17:31:29+00:00"
+            "time": "2026-11-26T19:32:19+00:00"
         },
         {
             "name": "atom-fm/view",
-            "version": "v0.1.0",
+            "version": "v1.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/atom-fm/view.git",
-                "reference": "2e5641180d887aa10256c84467f394ed7b53058f"
+                "reference": "dfc68bc7668ad076e170fcb0780cfb51d9661576"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/atom-fm/view/zipball/2e5641180d887aa10256c84467f394ed7b53058f",
-                "reference": "2e5641180d887aa10256c84467f394ed7b53058f",
+                "url": "https://api.github.com/repos/atom-fm/view/zipball/dfc68bc7668ad076e170fcb0780cfb51d9661576",
+                "reference": "dfc68bc7668ad076e170fcb0780cfb51d9661576",
                 "shasum": ""
             },
             "require": {
@@ -464,10 +497,9 @@
             "description": "Template parsing and component rendering for PHP",
             "support": {
                 "issues": "https://github.com/atom-fm/view/issues",
-                "source": "https://github.com/atom-fm/view/tree/v0.1.0"
+                "source": "https://github.com/atom-fm/view/tree/v1.0.0"
             },
-            "time": "2026-11-26T17:29:26+00:00",
-            "published-time": "2026-11-26T19:24:18+00:00"
+            "time": "2026-12-05T12:00:29+00:00"
         },
         {
             "name": "dflydev/dot-access-data",
@@ -542,8 +574,7 @@
                 "issues": "https://github.com/dflydev/dflydev-dot-access-data/issues",
                 "source": "https://github.com/dflydev/dflydev-dot-access-data/tree/v3.0.3"
             },
-            "time": "2024-07-08T12:26:09+00:00",
-            "published-time": "2024-07-08T12:27:13+00:00"
+            "time": "2024-07-08T12:26:09+00:00"
         },
         {
             "name": "doctrine/lexer",
@@ -618,8 +649,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-01T06:59:29+00:00",
-            "published-time": "2026-10-01T07:01:28+00:00"
+            "time": "2026-10-01T06:59:29+00:00"
         },
         {
             "name": "dragonmantank/cron-expression",
@@ -683,8 +713,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-10-19T17:53:57+00:00",
-            "published-time": "2026-10-19T17:54:31+00:00"
+            "time": "2026-10-19T17:53:57+00:00"
         },
         {
             "name": "egulias/email-validator",
@@ -751,8 +780,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-22T16:52:20+00:00",
-            "published-time": "2026-11-22T22:05:57+00:00"
+            "time": "2026-11-22T16:52:20+00:00"
         },
         {
             "name": "league/commonmark",
@@ -859,8 +887,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-01T12:13:14+00:00",
-            "published-time": "2026-12-01T12:13:25+00:00"
+            "time": "2026-12-01T12:13:14+00:00"
         },
         {
             "name": "league/config",
@@ -942,8 +969,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2022-12-11T20:36:23+00:00",
-            "published-time": "2022-12-11T20:36:45+00:00"
+            "time": "2022-12-11T20:36:23+00:00"
         },
         {
             "name": "nette/schema",
@@ -1010,8 +1036,7 @@
                 "issues": "https://github.com/nette/schema/issues",
                 "source": "https://github.com/nette/schema/tree/v1.4.0"
             },
-            "time": "2026-10-22T02:12:50+00:00",
-            "published-time": "2026-10-22T02:14:45+00:00"
+            "time": "2026-10-22T02:12:50+00:00"
         },
         {
             "name": "nette/utils",
@@ -1102,8 +1127,7 @@
                 "issues": "https://github.com/nette/utils/issues",
                 "source": "https://github.com/nette/utils/tree/v4.1.6"
             },
-            "time": "2026-10-20T17:07:56+00:00",
-            "published-time": "2026-10-20T17:48:30+00:00"
+            "time": "2026-10-20T17:07:56+00:00"
         },
         {
             "name": "phiki/phiki",
@@ -1177,8 +1201,7 @@
                     "type": "other"
                 }
             ],
-            "time": "2026-07-22T19:51:40+00:00",
-            "published-time": "2026-07-22T19:59:49+00:00"
+            "time": "2026-07-22T19:51:40+00:00"
         },
         {
             "name": "psr/container",
@@ -1231,8 +1254,7 @@
                 "issues": "https://github.com/php-fig/container/issues",
                 "source": "https://github.com/php-fig/container/tree/2.0.2"
             },
-            "time": "2021-11-05T16:47:00+00:00",
-            "published-time": "2021-11-05T16:53:27+00:00"
+            "time": "2021-11-05T16:47:00+00:00"
         },
         {
             "name": "psr/event-dispatcher",
@@ -1282,8 +1304,7 @@
                 "issues": "https://github.com/php-fig/event-dispatcher/issues",
                 "source": "https://github.com/php-fig/event-dispatcher/tree/1.0.0"
             },
-            "time": "2019-01-08T18:20:26+00:00",
-            "published-time": "2019-03-25T15:31:44+00:00"
+            "time": "2019-01-08T18:20:26+00:00"
         },
         {
             "name": "psr/log",
@@ -1333,8 +1354,7 @@
             "support": {
                 "source": "https://github.com/php-fig/log/tree/3.0.2"
             },
-            "time": "2024-09-11T13:17:53+00:00",
-            "published-time": "2024-09-11T13:21:14+00:00"
+            "time": "2024-09-11T13:17:53+00:00"
         },
         {
             "name": "psr/simple-cache",
@@ -1385,8 +1405,7 @@
             "support": {
                 "source": "https://github.com/php-fig/simple-cache/tree/3.0.0"
             },
-            "time": "2021-10-29T13:26:27+00:00",
-            "published-time": "2021-10-29T13:27:19+00:00"
+            "time": "2021-10-29T13:26:27+00:00"
         },
         {
             "name": "symfony/deprecation-contracts",
@@ -1457,8 +1476,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-09-16T14:15:10+00:00",
-            "published-time": "2026-11-04T11:25:34+00:00"
+            "time": "2026-09-16T14:15:10+00:00"
         },
         {
             "name": "symfony/event-dispatcher",
@@ -1546,8 +1564,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-04T11:35:44+00:00",
-            "published-time": "2026-11-28T12:11:10+00:00"
+            "time": "2026-11-04T11:35:44+00:00"
         },
         {
             "name": "symfony/event-dispatcher-contracts",
@@ -1627,8 +1644,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-09-16T14:15:10+00:00",
-            "published-time": "2026-11-04T11:25:36+00:00"
+            "time": "2026-09-16T14:15:10+00:00"
         },
         {
             "name": "symfony/mailer",
@@ -1718,8 +1734,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-27T14:25:25+00:00",
-            "published-time": "2026-11-28T12:13:46+00:00"
+            "time": "2026-11-27T14:25:25+00:00"
         },
         {
             "name": "symfony/mime",
@@ -1812,8 +1827,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-27T14:25:25+00:00",
-            "published-time": "2026-11-28T12:11:31+00:00"
+            "time": "2026-11-27T14:25:25+00:00"
         },
         {
             "name": "symfony/polyfill-ctype",
@@ -1896,8 +1910,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-04-10T16:19:22+00:00",
-            "published-time": "2026-04-26T14:44:50+00:00"
+            "time": "2026-04-10T16:19:22+00:00"
         },
         {
             "name": "symfony/polyfill-intl-idn",
@@ -1984,8 +1997,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-09-23T14:40:04+00:00",
-            "published-time": "2026-09-30T10:23:39+00:00"
+            "time": "2026-09-23T14:40:04+00:00"
         },
         {
             "name": "symfony/polyfill-intl-normalizer",
@@ -2070,8 +2082,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-09-23T22:02:09+00:00",
-            "published-time": "2026-09-30T10:23:47+00:00"
+            "time": "2026-09-23T22:02:09+00:00"
         },
         {
             "name": "symfony/polyfill-mbstring",
@@ -2156,8 +2167,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-28T09:35:49+00:00",
-            "published-time": "2026-10-28T10:07:45+00:00"
+            "time": "2026-10-28T09:35:49+00:00"
         },
         {
             "name": "symfony/polyfill-php80",
@@ -2241,8 +2251,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-09-25T15:50:05+00:00",
-            "published-time": "2026-09-30T10:23:35+00:00"
+            "time": "2026-09-25T15:50:05+00:00"
         },
         {
             "name": "symfony/service-contracts",
@@ -2329,8 +2338,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-20T17:38:25+00:00",
-            "published-time": "2026-11-04T11:25:33+00:00"
+            "time": "2026-10-20T17:38:25+00:00"
         },
         {
             "name": "symfony/yaml",
@@ -2407,8 +2415,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-27T13:28:56+00:00",
-            "published-time": "2026-11-28T12:11:52+00:00"
+            "time": "2026-11-27T13:28:56+00:00"
         }
     ],
     "packages-dev": [],
@@ -2423,5 +2430,5 @@
         "ext-pdo_sqlite": "*"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.11.0"
+    "plugin-api-version": "2.6.0"
 }
