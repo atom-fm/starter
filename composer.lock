@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "d20b39b0d115bee31f3d254506459b3c",
+    "content-hash": "68ea1d957e05f64bd4469c38e985bee8",
     "packages": [
         {
             "name": "atom-fm/console",
@@ -52,16 +52,16 @@
         },
         {
             "name": "atom-fm/database",
-            "version": "v0.1.0",
+            "version": "v1.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/atom-fm/database.git",
-                "reference": "dc76176a17aab6b5a7328ecb7ff7d88b6150f019"
+                "reference": "cd9d6e665c97034d46296884d6bf702da6f0c7ba"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/atom-fm/database/zipball/dc76176a17aab6b5a7328ecb7ff7d88b6150f019",
-                "reference": "dc76176a17aab6b5a7328ecb7ff7d88b6150f019",
+                "url": "https://api.github.com/repos/atom-fm/database/zipball/cd9d6e665c97034d46296884d6bf702da6f0c7ba",
+                "reference": "cd9d6e665c97034d46296884d6bf702da6f0c7ba",
                 "shasum": ""
             },
             "require": {
@@ -92,10 +92,10 @@
             "description": "PDO drivers, schema tools, and migrations for PHP",
             "support": {
                 "issues": "https://github.com/atom-fm/database/issues",
-                "source": "https://github.com/atom-fm/database/tree/v0.1.0"
+                "source": "https://github.com/atom-fm/database/tree/v1.0.0"
             },
-            "time": "2026-11-26T17:29:27+00:00",
-            "published-time": "2026-11-26T19:24:30+00:00"
+            "time": "2026-12-05T12:30:22+00:00",
+            "published-time": "2026-12-05T12:35:45+00:00"
         },
         {
             "name": "atom-fm/di",
