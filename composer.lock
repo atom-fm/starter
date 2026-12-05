@@ -249,16 +249,16 @@
         },
         {
             "name": "atom-fm/orm",
-            "version": "v0.1.2",
+            "version": "v0.1.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/atom-fm/orm.git",
-                "reference": "b53f8bd71741490d5d9b8bca24f7d362ad0e032b"
+                "reference": "46c2f18949feec442b15e643d909cffa1bfdc70b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/atom-fm/orm/zipball/b53f8bd71741490d5d9b8bca24f7d362ad0e032b",
-                "reference": "b53f8bd71741490d5d9b8bca24f7d362ad0e032b",
+                "url": "https://api.github.com/repos/atom-fm/orm/zipball/46c2f18949feec442b15e643d909cffa1bfdc70b",
+                "reference": "46c2f18949feec442b15e643d909cffa1bfdc70b",
                 "shasum": ""
             },
             "require": {
@@ -288,10 +288,10 @@
             "description": "Attribute-based PHP models and persistence using PDO",
             "support": {
                 "issues": "https://github.com/atom-fm/orm/issues",
-                "source": "https://github.com/atom-fm/orm/tree/v0.1.2"
+                "source": "https://github.com/atom-fm/orm/tree/v0.1.3"
             },
-            "time": "2026-11-26T17:29:27+00:00",
-            "published-time": "2026-11-26T17:30:43+00:00"
+            "time": "2026-12-02T14:57:36+00:00",
+            "published-time": "2026-12-02T14:58:18+00:00"
         },
         {
             "name": "atom-fm/profiler",
